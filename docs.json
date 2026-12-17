@@ -1,0 +1,44 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - Client Statements",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started",
+          "settings"
+        ]
+      },
+      {
+        "group": "Statements",
+        "pages": [
+          "statement-types",
+          "viewing-statements",
+          "statements-list"
+        ]
+      },
+      {
+        "group": "Sending Statements",
+        "pages": [
+          "emailing-statements",
+          "auto-send",
+          "statement-links"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "client-portal",
+          "emails"
+        ]
+      }
+    ]
+  }
+}
